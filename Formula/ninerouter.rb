@@ -13,6 +13,6 @@ class Ninerouter < Formula
   end
 
   test do
-    assert_equal version.to_s, shell_output("#{bin}/9router --version").strip
+    assert_equal version.to_s, shell_output("#{bin}/9router --version").lines.last.strip
   end
 end
